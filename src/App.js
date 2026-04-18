@@ -1,25 +1,39 @@
-import logo from './logo.svg';
 import './App.css';
+import BatteryChecker from './Components/Battery';
+// import BarcodeScanner from './Components/BarcodeScanner';
+import BmiCalculator from './Components/BMI';
+import BudgetPlanner from './Components/BudgetPlanner';
+import DailyPlanner from './Components/DailyPlanner';
+import EmiCalculator from './Components/EMI';
+// import Filecleaner from './Components/Filecleaner';
+import GSTCalculator from './Components/GST';
+// import HabitTracker from './Components/HabitTracker';
+import IncomeTaxCalculator from './Components/IncomeTax';
+import QrGenerator from './Components/QRgenerator';
+import AutoStepCounterMobile from './Components/StepsCounter';
+import Todolist from './Components/TodoList';
+import WaterReminder from './Components/WaterRem';
+
 
 function App() {
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <EmiCalculator />
+      <BmiCalculator />
+      <GSTCalculator />
+      <QrGenerator />
+      <Todolist />
+      <IncomeTaxCalculator />
+      <WaterReminder />
+      <BatteryChecker />
+      <AutoStepCounterMobile />
+      <DailyPlanner />
+      <BudgetPlanner />
+      {/* <Filecleaner /> */}
+      {/* <HabitTracker /> */}
+      {/* <BarcodeScanner /> */}
     </div>
-  );
+  )
 }
-
 export default App;
